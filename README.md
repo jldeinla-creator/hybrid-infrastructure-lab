@@ -153,7 +153,7 @@ Each project focuses on practical tasks that can be found in real IT environment
                │                  │                  │
         ┌──────▼──────┐    ┌──────▼──────┐    ┌──────▼──────┐
         │ Windows     │    │    Linux    │    │    Other    │
-        │ Server 2022 │    │   Server    │    │     VMs     │
+        │ Server 2025 │    │   Server    │    │     VMs     │
         └──────┬──────┘    └─────────────┘    └─────────────┘
                │
          ┌─────┼─────────┐

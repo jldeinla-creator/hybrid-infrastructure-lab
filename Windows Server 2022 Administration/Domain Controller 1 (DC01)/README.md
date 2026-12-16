@@ -6,6 +6,8 @@ You may see this message when the video file is too large to be previewed on the
 
 > “Sorry about that, but we can't show files that are this big right now.”
 
+![Alt text describing the image](C:\Users\John Lemuel Deinla\Documents\Windows Server 2022\Screenshots)
+
 This does not necessarily mean the video is broken. You can still download the file and watch it on your computer.
 
 ## Option 1: Click **View raw** (recommended)
